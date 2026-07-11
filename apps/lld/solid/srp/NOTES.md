@@ -8,7 +8,17 @@
 
 # O: Open/Closed Principle
 
-    - Open for extension and closed for modification
+    - Open for extension and closed for modification.
+      Eg. Initially our project supports eSewa(Everything works) only. One month later manager says add khalti.
+      So we modify the class. Another month they say to add ConnectIPS we have to modify it again and agian.
+
+      In this case Every time the business adds a new payment method... we modify PaymentService Agian again and again.
+      Working in same file we may accidently break other things and create bug on existing working code.
+
+      - We want to add khalti
+      - While editing the same PaymentService eSewa is broke mistakenly
+      - Now users can't pay with eSewa even though it was never added because of eSewa, it is due to addition of
+        khalti in Payment Service.
 
 # L: Liskov Substution Principle
 
