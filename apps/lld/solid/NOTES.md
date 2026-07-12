@@ -25,6 +25,8 @@
     - If class B is subtype of class A, Then we must be able to change object of A without changing the behaviour
       of B.
 
+      Subclass should preserve the capabilities of parent not narrow it down.
+
 # I: Interface Segmentation Principle
 
     - A class should not implement the unnecessary function which are not needed.
